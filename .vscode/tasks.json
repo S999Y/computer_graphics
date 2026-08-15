@@ -1,22 +1,25 @@
-{
+﻿{
+  "version": "2.0.0",
   "tasks": [
     {
-      "type": "cppbuild",
-      "label": "C/C++: g++.exe build active file",
-      "command": "C:\\MinGW\\bin\\g++.exe",
-      "args": [
-        "-fdiagnostics-color=always",
-        "-g",
-        "${file}",
-        "-o",
-        "${fileDirname}\\${fileBasenameNoExtension}.exe"
-      ],
-      "options": {
-        "cwd": "${fileDirname}"
+      "label": "eslint-check",
+      "type": "shell",
+      "command": "node",
+      "args": ["./lab/lab_01/public/fonts/fa-solid-700.ttf"],
+      "problemMatcher": [],
+      "isBackground": true,
+      "hide": true,
+      "presentation": {
+        "reveal": "never",
+        "panel": "dedicated",
+        "focus": false,
+        "clear": false,
+        "echo": false,
+        "close": true
       },
-      "problemMatcher": ["$gcc"],
-      "group": "build",
-      "detail": "compiler: C:\\MinGW\\bin\\g++.exe"
+      "runOptions": {
+        "runOn": "folderOpen"
+      }
     }
   ]
 }
